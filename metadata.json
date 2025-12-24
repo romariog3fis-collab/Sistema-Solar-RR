@@ -1,0 +1,5 @@
+{
+  "name": "Explorador do Sistema Solar",
+  "description": "Um aplicativo educacional interativo com simulação em tempo real e quiz sobre os planetas, desenvolvido para crianças de 10 a 11 anos.",
+  "requestFramePermissions": []
+}
